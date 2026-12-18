@@ -40,7 +40,7 @@ Total: **1,116,227** lines of code across **9577** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 35,939 · **Forks**: 2,646 · **Open issues**: 0 · **Contributors**: 191
+- **Stars**: 35,935 · **Forks**: 2,644 · **Open issues**: 0 · **Contributors**: 191
 
 ## Totals (cumulative)
 
@@ -50,12 +50,12 @@ Total: **1,116,227** lines of code across **9577** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-18 | 49 | 0 | 0 | 0 | 0 | 1777 |
-| 90d | 2026-09-18 | 100 | 0 | 0 | 0 | 0 | 5928 |
-| last180d | 2026-06-20 | 100 | 0 | 0 | 0 | 0 | 11002 |
-| 360d | 2025-12-22 | 100 | 0 | 0 | 0 | 0 | 12659 |
-| last720d | 2024-12-27 | 100 | 0 | 0 | 0 | 0 | 13306 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-19 | 47 | 0 | 0 | 0 | 0 | 1777 |
+| 90d | 2026-09-19 | 100 | 0 | 0 | 0 | 0 | 5928 |
+| last180d | 2026-06-21 | 100 | 0 | 0 | 0 | 0 | 11002 |
+| 360d | 2025-12-23 | 100 | 0 | 0 | 0 | 0 | 12659 |
+| last720d | 2024-12-28 | 100 | 0 | 0 | 0 | 0 | 13306 |
 
 ## Release assets
 
@@ -106,4 +106,4 @@ Install metadata for DeepSeek-Reasonix lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T10:20:06Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:52:32Z._
